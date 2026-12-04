@@ -381,3 +381,6 @@ game_id,date,season_type,home,home_pts,away,away_pts
 401910084,20261202,regular-season,LAC,122,MIN,124
 401910085,20261202,regular-season,ATL,119,IND,127
 401910088,20261202,regular-season,SA,120,TOR,109
+401910086,20261203,regular-season,MIA,125,WSH,121
+401910087,20261203,regular-season,CHI,104,CLE,116
+401910089,20261203,regular-season,POR,118,UTAH,109
