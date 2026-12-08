@@ -395,3 +395,7 @@ game_id,date,season_type,home,home_pts,away,away_pts
 401937100,20261206,regular-season,MIN,105,LAC,104
 401937101,20261206,regular-season,OKC,113,LAL,117
 401937102,20261206,regular-season,DEN,115,SAC,102
+401937103,20261207,regular-season,IND,138,MIA,110
+401937104,20261207,regular-season,TOR,117,CHA,111
+401937105,20261207,regular-season,CHI,91,BKN,118
+401937106,20261207,regular-season,NO,119,GS,120
