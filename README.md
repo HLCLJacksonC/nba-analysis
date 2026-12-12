@@ -1,23 +1,23 @@
 # NBA Elo Tracker
 
-_Regular season · 348 games through 20261210 · updated 20261211_
+_Regular season · 349 games through 20261211 · updated 20261212_
 
 Elo: K=20, home-court +100, everyone starts at 1500. Data from ESPN's public scoreboard API. Game log: [games.csv](games.csv) · daily rating snapshots: [elo_history.csv](elo_history.csv).
 
 | # | Team | Elo | 7d | W-L | PPG | OPP PPG | Diff |
 |--:|:--|--:|--:|:--:|--:|--:|--:|
-| 1 | SA | 1620 | +23 | 20-4 | 117.1 | 105.7 | +11.4 |
+| 1 | SA | 1611 | +3 | 20-5 | 115.8 | 105.2 | +10.6 |
 | 2 | LAL | 1592 | -7 | 18-5 | 118.0 | 112.1 | +5.8 |
 | 3 | HOU | 1591 | +13 | 18-5 | 119.1 | 109.5 | +9.7 |
 | 4 | MIN | 1570 | -10 | 18-7 | 115.2 | 106.4 | +8.8 |
-| 5 | PHI | 1569 | -22 | 18-7 | 112.1 | 111.2 | +0.9 |
-| 6 | MIA | 1562 | -5 | 15-8 | 119.4 | 117.1 | +2.3 |
-| 7 | BOS | 1560 | +26 | 15-8 | 110.7 | 102.8 | +7.9 |
+| 5 | PHI | 1569 | -14 | 18-7 | 112.1 | 111.2 | +0.9 |
+| 6 | BOS | 1568 | +35 | 16-8 | 110.0 | 102.0 | +8.0 |
+| 7 | MIA | 1562 | -5 | 15-8 | 119.4 | 117.1 | +2.3 |
 | 8 | MEM | 1555 | +2 | 16-9 | 114.8 | 108.5 | +6.3 |
 | 9 | DET | 1547 | +1 | 14-8 | 111.0 | 105.8 | +5.2 |
 | 10 | POR | 1545 | -21 | 15-9 | 114.0 | 110.1 | +3.8 |
-| 11 | ATL | 1542 | -5 | 14-9 | 114.2 | 111.6 | +2.6 |
-| 12 | DAL | 1530 | -3 | 13-9 | 113.2 | 111.4 | +1.9 |
+| 11 | ATL | 1542 | -13 | 14-9 | 114.2 | 111.6 | +2.6 |
+| 12 | DAL | 1530 | +8 | 13-9 | 113.2 | 111.4 | +1.9 |
 | 13 | DEN | 1524 | -4 | 12-9 | 115.0 | 116.0 | -1.0 |
 | 14 | ORL | 1520 | -3 | 11-11 | 107.9 | 109.5 | -1.6 |
 | 15 | GS | 1517 | +18 | 13-10 | 112.7 | 112.3 | +0.3 |
@@ -37,12 +37,13 @@ Elo: K=20, home-court +100, everyone starts at 1500. Data from ESPN's public sco
 | 29 | MIL | 1384 | -18 | 4-20 | 109.6 | 119.9 | -10.2 |
 | 30 | SAC | 1383 | +9 | 3-19 | 106.2 | 118.7 | -12.5 |
 
-**Rising (7d):** BOS +26, UTAH +24, SA +23 · **Falling (7d):** MIL -18, POR -21, PHI -22
+**Rising (7d):** BOS +35, UTAH +24, WSH +22 · **Falling (7d):** PHX -18, MIL -18, POR -21
 
 ## Last 10 games
 
 | Date | Matchup | Score | Margin |
 |:--|:--|:--|--:|
+| 20261211 | SA @ BOS | 84-94 | BOS by 10 |
 | 20261210 | POR @ DAL | 95-129 | DAL by 34 |
 | 20261210 | DET @ PHI | 110-93 | DET by 17 |
 | 20261210 | HOU @ LAC | 127-113 | HOU by 14 |
@@ -52,4 +53,3 @@ Elo: K=20, home-court +100, everyone starts at 1500. Data from ESPN's public sco
 | 20261210 | OKC @ PHX | 123-104 | OKC by 19 |
 | 20261210 | TOR @ MIL | 130-119 | TOR by 11 |
 | 20261210 | CLE @ MIA | 89-139 | MIA by 50 |
-| 20261210 | NO @ BKN | 116-121 | BKN by 5 |
