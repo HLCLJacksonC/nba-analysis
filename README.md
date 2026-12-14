@@ -1,6 +1,6 @@
 # NBA Elo Tracker
 
-_Regular season · 356 games through 20261212 · updated 20261213_
+_Regular season · 357 games through 20261212 · updated 20261213_
 
 Elo: K=20, home-court +100, everyone starts at 1500. Data from ESPN's public scoreboard API. Game log: [games.csv](games.csv) · daily rating snapshots: [elo_history.csv](elo_history.csv).
 
@@ -14,11 +14,11 @@ Elo: K=20, home-court +100, everyone starts at 1500. Data from ESPN's public sco
 | 6 | MIA | 1568 | +1 | 16-8 | 118.8 | 116.3 | +2.4 |
 | 7 | MEM | 1558 | -8 | 17-9 | 115.6 | 108.3 | +7.3 |
 | 8 | PHI | 1555 | -28 | 18-8 | 111.7 | 111.5 | +0.2 |
-| 9 | DET | 1547 | +14 | 14-8 | 111.0 | 105.8 | +5.2 |
-| 10 | POR | 1545 | -8 | 15-9 | 114.0 | 110.1 | +3.8 |
-| 11 | ATL | 1542 | -13 | 14-9 | 114.2 | 111.6 | +2.6 |
-| 12 | DEN | 1535 | +6 | 13-9 | 116.0 | 116.3 | -0.3 |
-| 13 | ORL | 1534 | +11 | 12-11 | 108.3 | 109.1 | -0.8 |
+| 9 | ATL | 1554 | -0 | 15-9 | 114.5 | 111.7 | +2.8 |
+| 10 | DET | 1547 | +14 | 14-8 | 111.0 | 105.8 | +5.2 |
+| 11 | DEN | 1535 | +6 | 13-9 | 116.0 | 116.3 | -0.3 |
+| 12 | ORL | 1534 | +11 | 12-11 | 108.3 | 109.1 | -0.8 |
+| 13 | POR | 1532 | -21 | 15-10 | 114.0 | 110.6 | +3.4 |
 | 14 | DAL | 1530 | +8 | 13-9 | 113.2 | 111.4 | +1.9 |
 | 15 | GS | 1528 | +30 | 14-10 | 112.8 | 112.1 | +0.7 |
 | 16 | NY | 1495 | -10 | 13-12 | 109.2 | 106.2 | +3.0 |
@@ -43,6 +43,7 @@ Elo: K=20, home-court +100, everyone starts at 1500. Data from ESPN's public sco
 
 | Date | Matchup | Score | Margin |
 |:--|:--|:--|--:|
+| 20261212 | ATL @ POR | 121-114 | ATL by 7 |
 | 20261212 | DEN @ UTAH | 137-123 | DEN by 14 |
 | 20261212 | MIN @ PHX | 131-119 | MIN by 12 |
 | 20261212 | NY @ MIA | 98-104 | MIA by 6 |
@@ -52,4 +53,3 @@ Elo: K=20, home-court +100, everyone starts at 1500. Data from ESPN's public sco
 | 20261212 | MIL @ MEM | 103-136 | MEM by 33 |
 | 20261211 | SA @ BOS | 84-94 | BOS by 10 |
 | 20261210 | POR @ DAL | 95-129 | DAL by 34 |
-| 20261210 | DET @ PHI | 110-93 | DET by 17 |
