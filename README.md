@@ -1,20 +1,20 @@
 # NBA Elo Tracker
 
-_Regular season · 368 games through 20261214 · updated 20261215_
+_Regular season · 369 games through 20261215 · updated 20261216_
 
 Elo: K=20, home-court +100, everyone starts at 1500. Data from ESPN's public scoreboard API. Game log: [games.csv](games.csv) · daily rating snapshots: [elo_history.csv](elo_history.csv).
 
 | # | Team | Elo | 7d | W-L | PPG | OPP PPG | Diff |
 |--:|:--|--:|--:|:--:|--:|--:|--:|
-| 1 | SA | 1611 | +3 | 20-5 | 115.8 | 105.2 | +10.6 |
+| 1 | SA | 1619 | -1 | 21-5 | 115.8 | 105.5 | +10.3 |
 | 2 | LAL | 1596 | -14 | 19-5 | 117.7 | 111.8 | +5.9 |
 | 3 | MIN | 1589 | +5 | 20-7 | 116.0 | 107.2 | +8.7 |
 | 4 | MIA | 1578 | +21 | 17-8 | 119.0 | 116.5 | +2.5 |
 | 5 | HOU | 1576 | -7 | 18-6 | 118.6 | 109.6 | +9.0 |
-| 6 | BOS | 1573 | +26 | 17-8 | 111.0 | 102.0 | +8.9 |
-| 7 | MEM | 1565 | -2 | 18-9 | 116.3 | 109.0 | +7.3 |
+| 6 | BOS | 1573 | +13 | 17-8 | 111.0 | 102.0 | +8.9 |
+| 7 | MEM | 1565 | +10 | 18-9 | 116.3 | 109.0 | +7.3 |
 | 8 | PHI | 1547 | -36 | 18-9 | 111.3 | 112.3 | -1.0 |
-| 9 | ATL | 1544 | -10 | 15-10 | 114.1 | 112.2 | +2.0 |
+| 9 | ATL | 1544 | +3 | 15-10 | 114.1 | 112.2 | +2.0 |
 | 10 | ORL | 1541 | +7 | 13-11 | 109.3 | 108.8 | +0.6 |
 | 11 | DEN | 1535 | +3 | 13-9 | 116.0 | 116.3 | -0.3 |
 | 12 | DAL | 1534 | +12 | 14-9 | 113.5 | 111.0 | +2.4 |
@@ -29,7 +29,7 @@ Elo: K=20, home-court +100, everyone starts at 1500. Data from ESPN's public sco
 | 21 | PHX | 1463 | -13 | 11-14 | 112.6 | 114.7 | -2.0 |
 | 22 | CHI | 1458 | +5 | 9-15 | 114.5 | 120.4 | -6.0 |
 | 23 | WSH | 1450 | -12 | 9-16 | 109.1 | 115.8 | -6.7 |
-| 24 | CLE | 1448 | -16 | 10-15 | 114.9 | 117.9 | -3.0 |
+| 24 | CLE | 1439 | -24 | 10-16 | 114.8 | 117.9 | -3.1 |
 | 25 | UTAH | 1420 | -2 | 7-20 | 110.6 | 115.9 | -5.3 |
 | 26 | CHA | 1411 | +14 | 6-17 | 102.2 | 109.7 | -7.6 |
 | 27 | LAC | 1406 | -8 | 5-18 | 109.5 | 115.4 | -6.0 |
@@ -37,12 +37,13 @@ Elo: K=20, home-court +100, everyone starts at 1500. Data from ESPN's public sco
 | 29 | SAC | 1383 | +13 | 3-19 | 106.2 | 118.7 | -12.5 |
 | 30 | MIL | 1377 | -18 | 4-22 | 109.2 | 120.5 | -11.3 |
 
-**Rising (7d):** BOS +26, MIA +21, BKN +20 · **Falling (7d):** MIL -18, POR -21, PHI -36
+**Rising (7d):** MIA +21, BKN +20, NY +20 · **Falling (7d):** POR -21, CLE -24, PHI -36
 
 ## Last 10 games
 
 | Date | Matchup | Score | Margin |
 |:--|:--|:--|--:|
+| 20261215 | SA @ CLE | 117-113 | SA by 4 |
 | 20261214 | NO @ LAL | 103-111 | LAL by 8 |
 | 20261214 | MIN @ UTAH | 119-115 | MIN by 4 |
 | 20261214 | ATL @ PHX | 106-124 | PHX by 18 |
@@ -52,4 +53,3 @@ Elo: K=20, home-court +100, everyone starts at 1500. Data from ESPN's public sco
 | 20261214 | MIA @ CHI | 125-120 | MIA by 5 |
 | 20261214 | WSH @ BOS | 103-134 | BOS by 31 |
 | 20261214 | PHI @ ORL | 101-133 | ORL by 32 |
-| 20261214 | BKN @ DET | 108-106 | BKN by 2 |
