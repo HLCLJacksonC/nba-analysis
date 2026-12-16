@@ -1,6 +1,6 @@
 # NBA Elo Tracker
 
-_Regular season · 369 games through 20261215 · updated 20261216_
+_Regular season · 370 games through 20261215 · updated 20261216_
 
 Elo: K=20, home-court +100, everyone starts at 1500. Data from ESPN's public scoreboard API. Game log: [games.csv](games.csv) · daily rating snapshots: [elo_history.csv](elo_history.csv).
 
@@ -13,14 +13,14 @@ Elo: K=20, home-court +100, everyone starts at 1500. Data from ESPN's public sco
 | 5 | HOU | 1576 | -7 | 18-6 | 118.6 | 109.6 | +9.0 |
 | 6 | BOS | 1573 | +13 | 17-8 | 111.0 | 102.0 | +8.9 |
 | 7 | MEM | 1565 | +10 | 18-9 | 116.3 | 109.0 | +7.3 |
-| 8 | PHI | 1547 | -36 | 18-9 | 111.3 | 112.3 | -1.0 |
-| 9 | ATL | 1544 | +3 | 15-10 | 114.1 | 112.2 | +2.0 |
-| 10 | ORL | 1541 | +7 | 13-11 | 109.3 | 108.8 | +0.6 |
-| 11 | DEN | 1535 | +3 | 13-9 | 116.0 | 116.3 | -0.3 |
+| 8 | DEN | 1547 | +15 | 14-9 | 116.2 | 116.1 | +0.1 |
+| 9 | PHI | 1547 | -36 | 18-9 | 111.3 | 112.3 | -1.0 |
+| 10 | ATL | 1544 | +3 | 15-10 | 114.1 | 112.2 | +2.0 |
+| 11 | ORL | 1541 | +7 | 13-11 | 109.3 | 108.8 | +0.6 |
 | 12 | DAL | 1534 | +12 | 14-9 | 113.5 | 111.0 | +2.4 |
 | 13 | DET | 1532 | -1 | 14-9 | 110.8 | 105.9 | +4.9 |
-| 14 | POR | 1532 | -21 | 15-10 | 114.0 | 110.6 | +3.4 |
-| 15 | GS | 1522 | +13 | 14-11 | 113.4 | 113.0 | +0.4 |
+| 14 | GS | 1522 | +13 | 14-11 | 113.4 | 113.0 | +0.4 |
+| 15 | POR | 1519 | -34 | 15-11 | 113.8 | 110.9 | +2.9 |
 | 16 | NY | 1510 | +20 | 14-12 | 109.3 | 106.3 | +3.1 |
 | 17 | BKN | 1488 | +20 | 9-14 | 111.6 | 116.7 | -5.1 |
 | 18 | OKC | 1482 | +13 | 11-12 | 113.3 | 111.1 | +2.1 |
@@ -37,12 +37,13 @@ Elo: K=20, home-court +100, everyone starts at 1500. Data from ESPN's public sco
 | 29 | SAC | 1383 | +13 | 3-19 | 106.2 | 118.7 | -12.5 |
 | 30 | MIL | 1377 | -18 | 4-22 | 109.2 | 120.5 | -11.3 |
 
-**Rising (7d):** MIA +21, BKN +20, NY +20 · **Falling (7d):** POR -21, CLE -24, PHI -36
+**Rising (7d):** MIA +21, BKN +20, NY +20 · **Falling (7d):** CLE -24, POR -34, PHI -36
 
 ## Last 10 games
 
 | Date | Matchup | Score | Margin |
 |:--|:--|:--|--:|
+| 20261215 | DEN @ POR | 120-111 | DEN by 9 |
 | 20261215 | SA @ CLE | 117-113 | SA by 4 |
 | 20261214 | NO @ LAL | 103-111 | LAL by 8 |
 | 20261214 | MIN @ UTAH | 119-115 | MIN by 4 |
@@ -52,4 +53,3 @@ Elo: K=20, home-court +100, everyone starts at 1500. Data from ESPN's public sco
 | 20261214 | MIL @ DAL | 104-119 | DAL by 15 |
 | 20261214 | MIA @ CHI | 125-120 | MIA by 5 |
 | 20261214 | WSH @ BOS | 103-134 | BOS by 31 |
-| 20261214 | PHI @ ORL | 101-133 | ORL by 32 |
